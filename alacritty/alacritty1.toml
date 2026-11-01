@@ -1,0 +1,40 @@
+[window]
+title = "Alacritty Custom"
+decorations = "None"
+dynamic_padding = true
+opacity = 0.9
+padding.x = 30
+padding.y = 40
+
+[colors]
+[colors.primary]
+background = "#14002B"
+dim_foreground = "#ffffff"
+bright_foreground = "#ffffff"
+
+
+[colors.cursor]
+text = "CellBackground"
+cursor = "#ffcc00"
+
+[colors.normal]
+black = "#1e1e2e"
+red = "#EE27F5"
+green = "#27F591"
+yellow = "#E4F527"
+blue = "#E4F527"
+magenta = "#F5006A"
+cyan = "#5CE4FF"
+white = "#ffffff"
+
+
+
+[general]
+live_config_reload = true
+
+[cursor]
+style = { shape = "Beam", blinking = "On" }
+blink_interval = 200
+blink_timeout = 0
+unfocused_hollow = true
+thickness = 0.7

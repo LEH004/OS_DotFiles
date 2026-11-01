@@ -1,0 +1,14 @@
+[font]
+size = 11.0
+
+[font.normal]
+style = "Bold" 
+family = "Hack Nerd Font"
+
+[window]
+title = "Alacritty Custom"
+decorations = "None"
+dynamic_padding = true
+opacity = 0.4
+padding.x = 30
+padding.y = 40
